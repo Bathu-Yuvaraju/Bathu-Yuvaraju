@@ -3,7 +3,7 @@
 <h3 align="center">MERN Stack Developer | Problem Solver | Hackathon Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;Java+%7C+Python+%7C+DSA+Learner;Building+Projects+That+Solve+Problems;Hackathon+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Mern+Stack+Web+Developer;Java+%7C+Python+%7C+DSA+Learner;Building+Projects+That+Solve+Problems;Hackathon+Enthusiast" alt="Typing SVG" />
 </p>
 
 ---
