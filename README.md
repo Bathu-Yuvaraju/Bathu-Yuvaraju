@@ -74,9 +74,8 @@ A web-based job portal connecting students and recruiters.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bathu-Yuvaraju&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bathu-Yuvaraju&theme=tokyonight" alt="GitHub Profile Summary" width="100%" />
 </p>
-
 ## 🔥 GitHub Streak
 
 <p align="center">
