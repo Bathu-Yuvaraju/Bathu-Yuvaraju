@@ -91,14 +91,12 @@ A full-stack MERN application for managing campus services, grievances, and inst
   <img src="https://streak-stats.demolab.com?user=Bathu-Yuvaraju&theme=tokyonight&hide_border=true" />
 </p>
 ## 📅 Contribution Heatmap
-## 🔥 Contribution Heatmap
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Bathu-Yuvaraju/Bathu-Yuvaraju/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+<div align="center">
+
+<img src="https://gh-heat.anishroy.com/api/KTanoojsai/svg?theme=green&darkMode=true&transparent=true" width="100%" alt="GitHub Contribution Heatmap" />
+
 </div>
----
-
 ## 🤝 Connect With Me
 
 <p align="center">
