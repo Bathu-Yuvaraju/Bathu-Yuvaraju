@@ -90,6 +90,9 @@ A web-based job portal connecting students and recruiters.
   <a href="https://github.com/Bathu-Yuvaraju">
     <img src="https://img.shields.io/badge/GitHub-Bathu--Yuvaraju-black?style=for-the-badge&logo=github" />
   </a>
+  <a href="mailto:bathuyuvaraj@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </p>
 
 ---
