@@ -64,6 +64,14 @@ A web-based job portal connecting students and recruiters.
 - Student applications.
 - Recruiter-side job management.
 
+### 🏫 Smart Campus Communication System
+A full-stack MERN application for managing campus services, grievances, and institutional communication.
+- Student grievance submission and tracking.
+- Role-based access for Students, Staff/Admin, HOD, and Super Admin.
+- Student suggestions with a liking system.
+- Digital canteen menu and order tracking.
+- Announcements for exams, events, and academic updates.
+
 ---
 
 ## 🏆 Achievements
