@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Mern+Stack+Web+Developer;Java+%7C+Python+%7C+DSA+Learner;Building+Projects+That+Solve+Problems;Hackathon+Enthusiast" alt="Typing SVG" />
 </p>
-
+<img src="https://komarev.com/ghpvc/?username=bathu yuvaraju&label=Profile%20Views&color=2F81F7&style=flat" alt="Profile Views" />
 ---
 
 ## 🚀 About Me
@@ -81,7 +81,13 @@ A web-based job portal connecting students and recruiters.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Bathu-Yuvaraju&theme=tokyonight&hide_border=true" />
 </p>
+## 📅 Contribution Heatmap
 
+<div align="center">
+
+<img src="https://gh-heat.anishroy.com/api/KTanoojsai/svg?theme=green&darkMode=true&transparent=true" width="100%" alt="GitHub Contribution Heatmap" />
+
+</div>
 ---
 
 ## 🤝 Connect With Me
