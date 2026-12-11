@@ -5,8 +5,9 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Mern+Stack+Web+Developer;Java+%7C+Python+%7C+DSA+Learner;Building+Projects+That+Solve+Problems;Hackathon+Enthusiast" alt="Typing SVG" />
 </p>
-<img src="https://komarev.com/ghpvc/?username=bathu yuvaraju&label=Profile%20Views&color=2F81F7&style=flat" alt="Profile Views" />
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Bathu-Yuvaraju&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ## 🚀 About Me
 
